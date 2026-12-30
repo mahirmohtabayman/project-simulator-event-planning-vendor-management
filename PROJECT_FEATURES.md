@@ -1,11 +1,13 @@
 # Implemented Features
-## ID-01: Store Officer, Staff and Delivery Man Profile Creation
-As a Store Officer, I want to create new store officer, staff and delivery man profiles in the Vendor System so that they can be enrolled in the system.
-Acceptance Criteria: An OTP is sent to the user's mobile and a confirmation mail is sent to the registered email.
-**Status: Implemented**
 
-## ID-02: Staff Login, View and Update Profile
-As a Staff, I want to login with my username and password, view my own profile details and update my information in the Vendor System so that the system can authenticate me and I can keep my information correct.
-Acceptance Criteria: After successful login, the data associated with the user should be accessible.
-**Status: Implemented**
+## US-01: Client sign up with phone and email
+As a client, I want to sign up using my phone number and email, so that I can start planning my event.
+Acceptance Criteria: OTP is 6 digits and works for 5 minutes only. The account becomes active after both OTP and email link are verified. Status: Implemented
 
+## US-02: Login to role-based dashboard
+As a user, I want to log in and go straight to my own dashboard, so that I only see what is related to my role.
+Acceptance Criteria: After 5 wrong tries the account is locked for 15 minutes. Opening another role's page shows "Access denied". Status: Implemented
+
+## US-03: Admin creates staff accounts
+As an administrator, I want to make the accounts for coordinators and field agents myself, so that no outsider gets staff access.
+Acceptance Criteria: Staff roles are not shown in the public sign-up form. New staff must change the temporary password on first login. Status: Implemented
